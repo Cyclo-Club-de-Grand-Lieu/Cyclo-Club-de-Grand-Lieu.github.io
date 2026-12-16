@@ -1,0 +1,147 @@
+name: Preview pull request
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, closed]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  preview:
+    name: Preview
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    env:
+      HUGO_VERSION: 0.165.0
+
+    steps:
+      - name: Compute preview slug
+        id: slug
+        env:
+          BRANCH: ${{ github.event.pull_request.head.ref }}
+        run: |
+          set -euo pipefail
+          SLUG=$(printf '%s' "$BRANCH" \
+            | tr '[:upper:]' '[:lower:]' \
+            | sed -E 's/[^a-z0-9]+/-/g; s/^-+//; s/-+$//')
+          if [ -z "$SLUG" ]; then
+            SLUG="preview"
+          fi
+          echo "slug=${SLUG}" >> "$GITHUB_OUTPUT"
+          echo "branch=${BRANCH}" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout
+        if: github.event.action != 'closed'
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          submodules: recursive
+          fetch-depth: 0
+
+      - name: Install Hugo
+        if: github.event.action != 'closed'
+        run: |
+          wget -O "${{ runner.temp }}/hugo.deb" \
+            "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb"
+          sudo dpkg -i "${{ runner.temp }}/hugo.deb"
+          hugo version
+
+      - name: Setup Pages
+        if: github.event.action != 'closed'
+        id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Build site
+        if: github.event.action != 'closed'
+        env:
+          HUGO_ENVIRONMENT: production
+          HUGO_ENV: production
+          SLUG: ${{ steps.slug.outputs.slug }}
+        run: |
+          set -euo pipefail
+          BASE_URL="${{ steps.pages.outputs.base_url }}"
+          BASE_URL="${BASE_URL%/}/previews/${SLUG}/"
+          echo "Preview URL: ${BASE_URL}" >> "$GITHUB_STEP_SUMMARY"
+          hugo --gc --minify --baseURL "${BASE_URL}"
+
+      - name: Publish preview to gh-pages
+        if: github.event.action != 'closed'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SLUG: ${{ steps.slug.outputs.slug }}
+          BRANCH: ${{ steps.slug.outputs.branch }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          WORK="$RUNNER_TEMP/gh-pages"
+          REMOTE="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+
+          if git ls-remote --exit-code --heads "$REMOTE" gh-pages >/dev/null 2>&1; then
+            git clone --depth 1 --branch gh-pages "$REMOTE" "$WORK"
+          else
+            mkdir -p "$WORK"
+            git -C "$WORK" init
+            git -C "$WORK" checkout -b gh-pages
+            git -C "$WORK" remote add origin "$REMOTE"
+          fi
+
+          cd "$WORK"
+          rm -rf "previews/${SLUG}"
+          mkdir -p "previews/${SLUG}"
+          cp -a "$GITHUB_WORKSPACE/public/." "previews/${SLUG}/"
+          touch .nojekyll
+          git add -A
+
+          if git diff --cached --quiet; then
+            echo "No changes to publish"
+            exit 0
+          fi
+
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "Publish preview for ${BRANCH} (#${PR_NUMBER})"
+          git push origin gh-pages
+
+      - name: Remove preview from gh-pages
+        if: github.event.action == 'closed'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SLUG: ${{ steps.slug.outputs.slug }}
+          BRANCH: ${{ steps.slug.outputs.branch }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          WORK="$RUNNER_TEMP/gh-pages"
+          REMOTE="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+
+          if ! git ls-remote --exit-code --heads "$REMOTE" gh-pages >/dev/null 2>&1; then
+            echo "gh-pages branch does not exist, nothing to clean up"
+            exit 0
+          fi
+
+          git clone --depth 1 --branch gh-pages "$REMOTE" "$WORK"
+          cd "$WORK"
+          rm -rf "previews/${SLUG}"
+
+          if [ -d previews ] && [ -z "$(ls -A previews)" ]; then
+            rmdir previews
+          fi
+
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No preview found for ${SLUG}"
+            exit 0
+          fi
+
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "Remove preview for ${BRANCH} (#${PR_NUMBER})"
+          git push origin gh-pages
+          echo "Preview removed: previews/${SLUG}" >> "$GITHUB_STEP_SUMMARY"
