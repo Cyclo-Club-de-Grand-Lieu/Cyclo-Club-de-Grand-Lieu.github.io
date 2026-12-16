@@ -1,0 +1,21 @@
+# Hugo - fichiers générés
+/public/
+/resources/_gen/
+/resources/_hugo_cache/
+.hugo_build.lock
+
+# Dépendances et caches éventuels
+/node_modules/
+/.cache/
+
+# Fichiers système et éditeurs
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Secrets et variables d'environnement
+.env
+.env.*

@@ -1,0 +1,83 @@
+# -- Main Menu --
+# The main menu is displayed in the header at the top of the page.
+# Acceptable parameters are name, pageRef, page, url, title, weight.
+#
+# The simplest menu configuration is to provide:
+#   name = The name to be displayed in the menu link
+#   pageRef = The identifier of the page or section to link to
+#
+# By default, the menu is ordered alphabetically.
+# This can be overridden by providing a weight value. The menu will then be
+# ordered by weight from lowest to highest.
+
+[[main]]
+  name = "Actualités"
+  identifier = "actualites"
+  url = "/actualites/"
+  weight = 15
+
+[[main]]
+  name = "CCGL-Infos"
+  identifier = "infos"
+  url = "/pages/nos-activites/"
+  weight = 30
+
+[[main]]
+  name = "Activités permanentes"
+  parent = "infos"
+  url = "/pages/nos-activites/nos-activites/"
+  weight = 1
+
+[[main]]
+  name = "Règlement intérieur"
+  parent = "infos"
+  url = "/pages/nos-activites/reglement-interieur/"
+  weight = 3
+
+[[main]]
+  name = "Randonnées extérieures"
+  parent = "infos"
+  url = "/pages/nos-activites/randonnees-exterieures-organisees/"
+  weight = 4
+
+[[main]]
+  name = "Adhésion"
+  parent = "infos"
+  url = "/pages/nos-activites/adhesion/"
+  weight = 5
+
+[[main]]
+  name = "Nos organisations"
+  parent = "infos"
+  url = "/pages/nos-organisations/"
+  weight = 6
+
+[[main]]
+  name = "Réservations matériel"
+  parent = "infos"
+  url = "/reservation/"
+  weight = 8
+
+[[main]]
+  name = "Forum"
+  url = "https://cloud.famillemarceau.fr"
+  weight = 85
+
+[[main]]
+  name = "Contact"
+  url = "mailto:ccgl@laposte.net"
+  weight = 90
+
+# -- Footer Menu --
+# The footer menu is displayed at the bottom of the page, just before
+# the copyright notice.
+
+[[footer]]
+  name = "Réservations"
+  url = "/reservation/"
+  weight = 10
+
+[[footer]]
+  name = "Contact"
+  url = "mailto:ccgl@laposte.net"
+  weight = 20
