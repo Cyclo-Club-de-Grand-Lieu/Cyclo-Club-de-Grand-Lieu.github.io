@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cyclo-club-de-grand-lieu.github.io/sitemap.xml
