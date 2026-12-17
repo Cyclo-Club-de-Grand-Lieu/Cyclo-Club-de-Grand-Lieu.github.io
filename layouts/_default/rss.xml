@@ -1,0 +1,99 @@
+{{- $pctx := . -}}
+{{- if .IsHome -}}{{ $pctx = .Site }}{{- end -}}
+{{- $pages := slice -}}
+{{- if .IsHome -}}
+  {{- $pages = where .Site.RegularPages "Type" "in" .Site.Params.mainSections -}}
+{{- else if .IsSection -}}
+  {{- $pages = $pctx.RegularPages -}}
+{{- else -}}
+  {{- $pages = $pctx.Pages -}}
+{{- end -}}
+{{- $pages = $pages.ByDate.Reverse -}}
+{{- $limit := .Site.Config.Services.RSS.Limit -}}
+{{- if ge $limit 1 -}}
+  {{- $pages = $pages | first $limit -}}
+{{- end -}}
+
+{{- $siteTitle := .Site.Title -}}
+{{- $title := $siteTitle -}}
+{{- if .IsHome -}}
+  {{- $title = printf "Actualités – %s" $siteTitle -}}
+{{- else if ne .Title $siteTitle -}}
+  {{- $title = printf "%s – %s" .Title $siteTitle -}}
+{{- end -}}
+{{- $description := printf "Les dernières actualités du %s" $siteTitle -}}
+{{- if and (not .IsHome) (ne .Section "actualites") -}}
+  {{- $description = printf "Contenus de la rubrique %s – %s" .Title $siteTitle -}}
+{{- end -}}
+{{- $copyright := .Site.Params.copyright -}}
+{{- if not $copyright -}}
+  {{- $copyright = printf "© %d %s" now.Year $siteTitle -}}
+{{- end -}}
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>{{ $title | transform.XMLEscape | safeHTML }}</title>
+    <link>{{ .Permalink }}</link>
+    <description>{{ $description | transform.XMLEscape | safeHTML }}</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>{{ site.Language.Locale }}</language>
+    {{- with .Site.Params.Author.email }}
+    <managingEditor>{{ . }}{{ with $.Site.Params.Author.name }} ({{ . }}){{ end }}</managingEditor>
+    <webMaster>{{ . }}{{ with $.Site.Params.Author.name }} ({{ . }}){{ end }}</webMaster>
+    {{- end }}
+    <copyright>{{ $copyright | transform.XMLEscape | safeHTML }}</copyright>
+    {{- if $pages }}
+    {{- $lastmod := (index ($pages.ByLastmod.Reverse) 0).Lastmod }}
+    <lastBuildDate>{{ $lastmod.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</lastBuildDate>
+    {{- end }}
+    {{- with .OutputFormats.Get "RSS" }}
+    {{ printf "<atom:link href=%q rel=\"self\" type=%q />" .Permalink .MediaType.Type | safeHTML }}
+    {{- end }}
+    {{- if and (.Site.Params.rssnext.feedId) (.Site.Params.rssnext.userId) }}
+    <follow_challenge>
+      <feedId>{{ .Site.Params.rssnext.feedId }}</feedId>
+      <userId>{{ .Site.Params.rssnext.userId }}</userId>
+    </follow_challenge>
+    {{- end }}
+    <image>
+      <url>{{ "android-chrome-192x192.png" | absURL }}</url>
+      <title>{{ $title | transform.XMLEscape | safeHTML }}</title>
+      <link>{{ .Permalink }}</link>
+    </image>
+    {{- range $pages }}
+    {{- $page := . }}
+    <item>
+      <title>{{ .Title | plainify | emojify | transform.XMLEscape | safeHTML }}</title>
+      <link>{{ .Permalink }}</link>
+      <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
+      <guid isPermaLink="true">{{ .Permalink }}</guid>
+      {{- range .Params.categories }}
+      <category>{{ . | transform.XMLEscape | safeHTML }}</category>
+      {{- end }}
+      {{- $summary := .Description }}
+      {{- if $summary }}
+        {{- $summary = $summary | transform.XMLEscape | safeHTML }}
+      {{- else }}
+        {{- $plain := .Plain | htmlUnescape | replaceRE "\\s+" " " | strings.TrimSpace }}
+        {{- if gt (strings.RuneCount $plain) 400 }}
+          {{- $plain = printf "%s…" (substr $plain 0 400) }}
+        {{- end }}
+        {{- $summary = $plain | transform.XMLEscape | safeHTML }}
+      {{- end }}
+      {{- if $summary }}
+      <description>{{ $summary }}</description>
+      {{- end }}
+      {{- $image := partial "functions/feature-image.html" . }}
+      {{- with $image }}
+        {{- $img := resources.Get . }}
+        {{- if not $img }}
+          {{- $img = $page.Resources.Get . }}
+        {{- end }}
+        {{- with $img }}
+      <media:content url="{{ .Permalink }}" medium="image" />
+        {{- end }}
+      {{- end }}
+    </item>
+    {{- end }}
+  </channel>
+</rss>

@@ -8,4 +8,21 @@
   <a class="news-category-pill" href="/categories/nos-circuits/">Nos circuits</a>
   <a class="news-category-pill" href="/categories/santé/">Santé</a>
   <a class="news-category-pill" href="/categories/sécurité/">Sécurité</a>
+  {{- $newsFeed := "" }}
+  {{- with site.GetPage "/actualites" }}
+    {{- with .OutputFormats.Get "RSS" }}
+      {{- $newsFeed = .RelPermalink }}
+    {{- end }}
+  {{- end }}
+  {{- with $newsFeed }}
+  <a
+    class="news-category-pill news-category-pill--rss"
+    href="{{ . }}"
+    type="application/rss+xml"
+    title="S'abonner au flux RSS des actualités"
+    aria-label="Flux RSS des actualités">
+    {{ partial "icon.html" "rss" }}
+    <span>Flux RSS</span>
+  </a>
+  {{- end }}
 </nav>

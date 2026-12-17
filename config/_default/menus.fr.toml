@@ -81,3 +81,8 @@
   name = "Contact"
   url = "mailto:ccgl@laposte.net"
   weight = 20
+
+[[footer]]
+  name = "Flux RSS"
+  url = "/actualites/index.xml"
+  weight = 30
