@@ -688,44 +688,6 @@ body > header #mobile-menu-dialog a:hover {
   color: rgba(var(--color-primary-300), 1);
 }
 
-/* Barre de navigation sur toute la largeur de la page */
-html,
-body {
-  overflow-x: clip;
-}
-
-body > header {
-  --header-pad: 1.5rem;
-  position: relative;
-  z-index: 50;
-  width: 100vw;
-  max-width: 100vw;
-  margin-top: 0;
-  margin-bottom: 0;
-  margin-left: calc(50% - 50vw);
-  margin-right: calc(50% - 50vw);
-  padding: 0.55rem max(var(--header-pad), calc((100vw - 80rem) / 2 + var(--header-pad)));
-  border-radius: 0;
-}
-
-@media (min-width: 640px) {
-  body > header {
-    --header-pad: 3.5rem;
-  }
-}
-
-@media (min-width: 768px) {
-  body > header {
-    --header-pad: 6rem;
-  }
-}
-
-@media (min-width: 1024px) {
-  body > header {
-    --header-pad: 8rem;
-  }
-}
-
 /* ===== Élargissement des zones de texte ===== */
 main .max-w-prose,
 #single_header,
