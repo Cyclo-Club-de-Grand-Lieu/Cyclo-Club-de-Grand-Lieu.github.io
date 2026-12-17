@@ -69,7 +69,9 @@ sharing:
   linkedin: "Poster sur LinkedIn"
   pinterest: "Poster sur Pinterest"
   reddit: "Poster sur Reddit"
+  telegram: "Partager sur Telegram"
   twitter: "Tweeter"
+  whatsapp: "Partager sur WhatsApp"
 
 shortcode:
   recent_articles: "Dernières actualités"
