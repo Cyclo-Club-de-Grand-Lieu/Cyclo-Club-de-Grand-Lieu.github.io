@@ -2,12 +2,9 @@
 {{ $current := $page.RelPermalink }}
 <nav class="news-category-nav not-prose" aria-label="Catégories des actualités">
   <a class="news-category-pill{{ if eq $current "/actualites/" }} news-category-pill--active{{ end }}" href="/actualites/">Toutes les actualités</a>
-  <a class="news-category-pill" href="/categories/saisons-passées/">Saisons passées</a>
-  <a class="news-category-pill" href="/categories/sorties-exceptionnelles/">Sorties exceptionnelles</a>
-  <a class="news-category-pill" href="/categories/week-end/">Week-end</a>
-  <a class="news-category-pill" href="/categories/nos-circuits/">Nos circuits</a>
-  <a class="news-category-pill" href="/categories/santé/">Santé</a>
-  <a class="news-category-pill" href="/categories/sécurité/">Sécurité</a>
+  {{- range site.Taxonomies.categories.Alphabetical }}
+    <a class="news-category-pill{{ if eq $current .Page.RelPermalink }} news-category-pill--active{{ end }}" href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }}</a>
+  {{- end }}
   {{- $newsFeed := "" }}
   {{- with site.GetPage "/actualites" }}
     {{- with .OutputFormats.Get "RSS" }}
