@@ -19,21 +19,23 @@ Retour : Le Dimanche dans l'après-midi après le repas
 
 [![Tract rando longue](/medias/images/tract-rando-longue.jpg)](/medias/images/tract-rando-longue.jpg "Tract rando longue")
 
-UN WEEK-END avec des circuits réalisés sur les 2 jours
+### Samedi
 
-Le Samedi:                                                                                       - Les cyclos ont fait les 136kms séparant ST AIGNAN et LES ROSIERS     [Circuit CYCLO](https://www.openrunner.com/route-details/16354251)
+- Les cyclos ont fait les 136 km séparant St-Aignan et Les Rosiers : [Circuit cyclo](https://www.openrunner.com/route-details/16354251)
+- Les VTT ont fait 2 circuits des environs
+- Les marcheurs ont fait une marche à Gennes
 
- - Les VTT ont fait 2 circuits des environs
+[Circuit marche](https://www.openrunner.com/route-details/16583456)
 
- - Les marcheurs ont fait une marche à Gennes
+### Dimanche
 
-[CIRCUIT MARCHE](https://www.openrunner.com/route-details/16583456)
+Les 3 sections ont participé à la rando de Longué.
 
-Le Dimanche : les 3 sections ont participé à la rando de LONGUÉ
+Les cyclos ajoutant 20 km au compteur en faisant la liaison à vélo depuis les Rosiers :
 
-Les cyclos ajoutant 20 kms au compteur en faisant la liaison à vélo depuis les Rosiers
+- [Cyclo Longué – 58 km](https://www.openrunner.com/route-details/16583575)
+- [Cyclo Longué – 87 km](https://www.openrunner.com/route-details/16583600)
 
-[CYCLO LONGUÉ -58 kms](https://www.openrunner.com/route-details/16583575)        [CYCLO LONGUÉ-87 kms](https://www.openrunner.com/route-details/16583600)
 
 Récompense du Club le plus éloigné
 
@@ -43,20 +45,22 @@ Récompense pour Jean-Claude à VTT
 
 [![230416 longue jean claude recompense](/medias/images/230416-longue-jean-claude-recompense.jpg)](/medias/images/230416-longue-jean-claude-recompense.jpg "230416 longue jean claude recompense")
 
-**LES INSCRITS**
+### Les inscrits
 
-Nous étions 26 
-- 11 Cyclos
-- 10 Marcheurs
--   5 VTT
+Nous étions 26 :
 
-**LOGEMENTS:**
+- 11 cyclos
+- 10 marcheurs
+- 5 VTT
+
+
+### Logements
 
  logement au camping  "Les Voiles d'Anjou"  soit en " Cottage "    ou soit en camping car ou VAN 
 Le site internet du camping
 <http://www.yellohvillage.fr/camping/les_voiles_d_anjou>‌
 
-**LES REPAS:**
+### Les repas
 
 Pour les repas
 Le Samedi Midi -  un pique-nique
@@ -64,13 +68,13 @@ Le Samedi soir - Diner dans un restaurant à Gennes S/Loire   " La Vallée de
 Le Petit déjeuner : fourni dans vos cottages ou Camping-car
 Le Dimanche midi- Déjeuner au Snack du camping.
 
-**TRANSPORT:**
+### Transport
 
-Soit à vélos à l'aller
-Soit en camping-car
-Soit en minibus
+- Soit à vélo à l'aller
+- Soit en camping-car
+- Soit en minibus
 
-**ACTIVITÉS:**
+### Activités
 
 Le Samedi
 

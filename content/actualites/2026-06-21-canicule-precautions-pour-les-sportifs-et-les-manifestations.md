@@ -10,6 +10,6 @@ aliases: ["/actualites/sante-securit/", "/pages/sante-securite/sante-securit.htm
 
 [![Canicule conseils pour les organisateurs de manifestations sportives png 7043](/medias/images/canicule-conseils-pour-les-organisateurs-de-manifestations-sportives-png-7043.png)](/medias/images/canicule-conseils-pour-les-organisateurs-de-manifestations-sportives-png-7043.png "Canicule conseils pour les organisateurs de manifestations sportives png 7043")
 
-FICHIER A TÉLÉCHARGER
+### Fichier à télécharger
 
 [Canicule conseils pour les sportifs et leurs entourage](/medias/files/canicule-conseils-pour-les-sportifs-et-leurs-entourage-hcsp-7025.pdf "Canicule conseils pour les sportifs et leurs entourage") (87.29 Ko)

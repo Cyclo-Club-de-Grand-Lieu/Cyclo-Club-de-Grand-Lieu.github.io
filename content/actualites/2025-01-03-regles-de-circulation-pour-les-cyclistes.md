@@ -7,4 +7,4 @@ categories: ["Sécurité"]
 ---
 
 
-[LES REGLES DE CIRCULATION POUR LES VÉLOS](https://www.securite-routiere.gouv.fr/reglementation-liee-aux-modes-de-deplacements/velo/regles-de-circulation-pour-les-cyclistes)
+[Les règles de circulation pour les vélos](https://www.securite-routiere.gouv.fr/reglementation-liee-aux-modes-de-deplacements/velo/regles-de-circulation-pour-les-cyclistes)

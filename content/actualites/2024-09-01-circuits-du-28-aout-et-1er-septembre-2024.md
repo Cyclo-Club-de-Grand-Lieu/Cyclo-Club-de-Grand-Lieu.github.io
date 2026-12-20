@@ -7,10 +7,10 @@ weight: 36
 categories: ["Sorties hebdomadaires"]
 ---
 
-[CCGL 2024-90KMS](https://www.openrunner.com/route-details/18841905)
+[CCGL 2024 – 90 km](https://www.openrunner.com/route-details/18841905)
 
-[CCGL 2024 70KMS](https://www.openrunner.com/route-details/18841683)
+[CCGL 2024 – 70 km](https://www.openrunner.com/route-details/18841683)
 
-[CCGL 2024-50KMS](https://www.openrunner.com/route-details/18837349)
+[CCGL 2024 – 50 km](https://www.openrunner.com/route-details/18837349)
 
 [![Capture d ecran 2024 06 28 075828](/medias/images/capture-d-ecran-2024-06-28-075828.jpg)](/medias/images/capture-d-ecran-2024-06-28-075828.jpg "Capture d ecran 2024 06 28 075828")

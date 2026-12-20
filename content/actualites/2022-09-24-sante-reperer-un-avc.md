@@ -7,13 +7,19 @@ categories: ["Santé"]
 ---
 
 
-• 150 000 AVC chaque année, 1 toutes les 4 minutes
+- 150 000 AVC chaque année, 1 toutes les 4 minutes.
+- 80 % à cause d'une ischémie, 20 % à cause d'une hémorragie.
+- 7 millions d'hypertendus en France.
+- L'AVC est une urgence : agir dans les 3 heures. 7 heures après, les dommages sont souvent irréversibles.
 
-• 80 % à cause d'une ischémie, 20 % à cause d'une hémorragie • 7 millions d'hypertendus en France,
+Après un AVC :
 
-• L'AVC, une urgence : agir dans les 3 heures. 7 heures après, dommages souvent irréversibles
+- 1 personne sur 5 décède dans le mois qui suit.
+- Les 3/4 des survivants en gardent des séquelles définitives.
+- 1/3 devient dépendant.
+- 1/4 ne reprendra jamais d'activité professionnelle.
+- 1/4 des patients qui ont fait un AVC sont dépressifs.
 
-Après un AVC : • 1 personne sur 5 décède dans le mois qui suit • les 3/4 des survivants en gardent des séquelles définitives • 1/3 devient dépendant • 1/4 ne reprendra jamais d'activité professionnelle • 1/4 des patients qui ont fait un AVC sont dépressifs
 
 L'AVC ne frappe pas que les personnes âgées.
 

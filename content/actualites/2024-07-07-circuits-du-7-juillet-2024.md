@@ -7,7 +7,7 @@ weight: 36
 categories: ["Sorties hebdomadaires"]
 ---
 
-[CCGL BOIS DE CÉNÉ 86KMS](https://www.openrunner.com/route-details/19360842)
+[CCGL Bois de Céné – 86 km](https://www.openrunner.com/route-details/19360842)
 
 [CCGL PAULX 72kms](https://www.openrunner.com/route-details/19360847)
 

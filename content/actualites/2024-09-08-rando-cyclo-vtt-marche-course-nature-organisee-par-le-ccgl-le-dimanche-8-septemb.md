@@ -5,59 +5,55 @@ date: "2024-09-08"
 weight: 18
 ---
 
-INSCRIPTION SUR PLACE LE JOUR DE LA RANDO
+### Inscription
 
-OU SUR
+Inscription sur place le jour de la rando ou sur Yapla du Crédit Agricole par carte bancaire.
 
-YAPLA du Crédit Agricole  par carte Bancaire
 
-***Liens Openrunner pour les circuits***
+### Liens OpenRunner pour les circuits
 
-**CYCLO ROUTE**
+#### Cyclo route
 
-[CYCLO ROUTE 50KMS](https://www.openrunner.com/route-details/18837349) [CYCLO ROUTE 70KMS](https://www.openrunner.com/route-details/18841683) [CYCLO ROUTE 90KMS](https://www.openrunner.com/route-details/18841905)
+- [Cyclo route – 50 km](https://www.openrunner.com/route-details/18837349)
+- [Cyclo route – 70 km](https://www.openrunner.com/route-details/18841683)
+- [Cyclo route – 90 km](https://www.openrunner.com/route-details/18841905)
 
-**GRAVEL**
+#### Gravel
 
-[GRAVEL 59kms](https://www.openrunner.com/route-details/19745505)  [GRAVEL 82Kms](https://www.openrunner.com/route-details/19798569)
+- [Gravel – 59 km](https://www.openrunner.com/route-details/19745505)
+- [Gravel – 82 km](https://www.openrunner.com/route-details/19798569)
 
-**VTT**
+#### VTT
 
-[VTT FAMILLE 20Kms](https://www.openrunner.com/route-details/19818589) [VTT 35Kms](https://www.openrunner.com/route-details/19336958) [VTT 45Kms](https://www.openrunner.com/route-details/19343537) [VTT 55 Kms](https://www.openrunner.com/route-details/19343550)
+- [VTT famille – 20 km](https://www.openrunner.com/route-details/19818589)
+- [VTT – 35 km](https://www.openrunner.com/route-details/19336958)
+- [VTT – 45 km](https://www.openrunner.com/route-details/19343537)
+- [VTT – 55 km](https://www.openrunner.com/route-details/19343550)
 
-Date..**.08/9/2024**
+### Informations pratiques
 
-Lieu:**ST AIGNAN DE GRAND LIEU**
+- **Date :** 08/09/2024
+- **Lieu :** St-Aignan-de-Grand-Lieu
+- **Nom de la rando :** La Grandlieu
+- **Organisateur :** Cyclo Club et Marche de Grand Lieu
+- **Lieu de rendez-vous :** Salle de l'Héronnière
+- **Horaires :** 7h30–13h00
+- **Site :** [www.ccgl.fr/](/)
+- **Prix public :** 6 € – gratuit pour les moins de 14 ans
+- **Contact :** [ccgl@laposte.net](mailto:ccgl@laposte.net)
 
-Nom de la rando : LA GRANDLIEU
 
-Organisateur :Cyclo Club et Marche de Grand Lieu
+### Description
 
-Lieu de R-d-V.....:**Salle de l'Héronnière**
+#### Tous les circuits sont nouveaux
 
-Horaires....**:7h30-13h00**
+- **VTT VTC Famille :** 20 km
+- **VTT :** 35 km, 45 km balisés ; 55 km traces GPS uniquement et inscription sur Yapla
+- **Cyclo :** 50 km, 70 km, 90 km – balisés et traces GPS
+- **Gravel :** 58 km, 85 km – traces GPS uniquement et inscription sur Yapla
+- **Marche :** 6,5 km, 10 km, 15 km
+  - Le 6,5 km : marche circuit famille avec vélo enfant autorisé
+- **Course nature :** 15 km – départ groupé à 9h00
 
-Site..:[www.ccgl.fr/](/)
 
-Prix public : 6€ -Gratuit pour les moins de 14 ans
-
-Contact [ccgl@laposte.net](mailto:ccgl@laposte.net)
-
-Description :
-
-TOUS LES CIRCUITS SONT NOUVEAUX
-* VTT VTC Famille : 20km
-
-* VTT: 35km-45km balisés                                  55km Traces GPS uniquement et inscription sur YAPLA
-
-* Cyclo : 50km – 70km - 90km -Balisés et traces GPS
-
-* Gravel : 58km – 85km -Traces GPS uniquement et inscription sur YAPLA
-
-* Marche : 6.5km-10km-15 km
-le 6.5kms Marche circuit famille avec vélo enfant autorisé
-
-*Course Nature: 15kms -départ groupé à 9H00
-
-Prévoir Gobelet
-Prenez date
+Prévoir un gobelet. Prenez date !

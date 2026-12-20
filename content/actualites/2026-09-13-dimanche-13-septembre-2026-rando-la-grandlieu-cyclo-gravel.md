@@ -9,11 +9,11 @@ categories: ["Nos organisations"]
 
 Amis at Amies cyclistes 🚴‍♀🚴🚴‍♂,
 
- La randonnée " la Grandlieu a eu lieu le
+La randonnée « La Grandlieu » a eu lieu le
 
-DIMANCHE 13 SEPTEMBRE 2026, départ de St Aignan de Grand Lieu (44)
+Dimanche 13 septembre 2026, départ de St-Aignan-de-Grand-Lieu (44)
 
-TOUR DE FRANCE CYCLO
+### Tour de France cyclo
 
 150km (D+ 830m) ou 200km (D+1120m) Corse inclue
 
@@ -33,13 +33,13 @@ Départ 7h50-> Groupe 150kms moy 24-26kms/h
 
 Tarif : 10€
 
-TOUR D'ITALIE CYCLO
+### Tour d'Italie cyclo
 
 100kms départ libre de 8h00 à 9h00
 
 Tarif : 7€
 
-TOUR DU LAC GRAVEL
+### Tour du lac gravel
 
 82kms ou 62kms départ libre de 7h30 à 8h30
 
@@ -49,6 +49,6 @@ Tarif : 7€
 
 [![Flyer la grandlieu 2026](/medias/images/flyer-la-grandlieu-2026.jpg)](/medias/images/flyer-la-grandlieu-2026.jpg "Flyer la grandlieu 2026")
 
-2025
+### 2025
 
-[LES PHOTOS ET LES COMMENTAIRES](/pages/nos-organisations/tour-de-france-en-sud-loire-le-samedi-22-avril-2023/)
+[Les photos et les commentaires](/pages/nos-organisations/tour-de-france-en-sud-loire-le-samedi-22-avril-2023/)

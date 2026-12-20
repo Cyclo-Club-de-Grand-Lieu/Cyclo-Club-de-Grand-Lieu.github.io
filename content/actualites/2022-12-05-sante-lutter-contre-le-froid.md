@@ -7,7 +7,7 @@ categories: ["Santé"]
 ---
 
 
-**LUTTER CONTRE LE FROID**
+## Lutter contre le froid
 
 Tu hésites à rouler quand la météo rafraîchie, alors soit curieux et lis ça:
 

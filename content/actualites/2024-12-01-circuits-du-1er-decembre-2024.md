@@ -7,8 +7,8 @@ weight: 36
 categories: ["Sorties hebdomadaires"]
 ---
 
-[CCGL221211-SSE-75kms](https://www.openrunner.com/route-details/15932663)
+[CCGL 221211 – SSE – 75 km](https://www.openrunner.com/route-details/15932663)
 
-[CCGL 221211 SSE 64KMS](https://www.openrunner.com/route-details/15932611)
+[CCGL 221211 – SSE – 64 km](https://www.openrunner.com/route-details/15932611)
 
 [![Capture d ecran 2024 11 30 112337](/medias/images/capture-d-ecran-2024-11-30-112337.jpg)](/medias/images/capture-d-ecran-2024-11-30-112337.jpg "Capture d ecran 2024 11 30 112337")

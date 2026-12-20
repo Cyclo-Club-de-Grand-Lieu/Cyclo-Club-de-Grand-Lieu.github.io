@@ -11,49 +11,47 @@ aliases: ["/pages/nos-circuits/nos-sorties-communes/la-chataigneraie-avril-2025.
 
 ## La Châtaigneraie
 
-LE PROGRAMME DU WEEKEND
+### Le programme du week-end
 
-30 participants dont
+30 participants dont :
 
 - 6 VTT
-
--12 Cyclos
-
--12 Marcheurs
+- 12 Cyclos
+- 12 Marcheurs
 
 [![Programme](/medias/images/programme.jpg)](/medias/images/programme.jpg "Programme")
 
-ARRIVEE DES MARCHEURS LE VENDREDI SOIR AU CAMPING
+### Arrivée des marcheurs le vendredi soir au camping
 
 [![2025 chataigneraie g marche mini](/medias/images/2025-chataigneraie-g-marche-mini.jpg)](/medias/images/2025-chataigneraie-g-marche-mini.jpg "2025 chataigneraie g marche mini")
 
-LE CAMPING DES CAMPING CAR
+### Le camping des camping-cars
 
 [![2025 chataigneraie camping car](/medias/images/2025-chataigneraie-camping-car.jpg)](/medias/images/2025-chataigneraie-camping-car.jpg "2025 chataigneraie camping car")
 
-LA HALTE DES CYCLOS A STE FLORENCE
+### La halte des cyclos à Ste-Florence
 
-Pause sur lr parcours du matin entre ST AIGNAN et LA CHATAIGNERAIE (Parcours de 108 kms)
+Pause sur le parcours du matin entre St-Aignan et La Châtaigneraie (parcours de 108 km)
 
 [![2025 chataigneraie cyclo ste florence](/medias/images/2025-chataigneraie-cyclo-ste-florence.jpg)](/medias/images/2025-chataigneraie-cyclo-ste-florence.jpg "2025 chataigneraie cyclo ste florence")
 
-Le parcours OPENRUNNER de la liaison
+Le parcours OpenRunner de la liaison
 
-[ST AIGNAN- CAMPING DE L'ETRUYERE](https://www.openrunner.com/route-details/21061099)
+[St-Aignan – Camping de l'Étruyère](https://www.openrunner.com/route-details/21061099)
 
-LES REPAS DES SAMEDI SOIR ET DIMANCHE MIDI AU RESTAURANT DU CAMPING
+### Les repas des samedi soir et dimanche midi au restaurant du camping
 
 [![2025 chataigneraie restau](/medias/images/2025-chataigneraie-restau.jpg)](/medias/images/2025-chataigneraie-restau.jpg "2025 chataigneraie restau")
 
 ## La rando de La Châtaigneraie
 
-L'AFFICHE
+### L'affiche
 
 De très beaux parcours dans le bocage vendéens (Valonné)
 
 [![Affiche rando de la chataigneraie](/medias/images/affiche-rando-de-la-chataigneraie.jpg)](/medias/images/affiche-rando-de-la-chataigneraie.jpg "Affiche rando de la chataigneraie")
 
-LES CIRCUITS CYCLOS
+### Les circuits cyclos
 
 [![Route 87kms](/medias/images/route-87kms.jpg)](/medias/images/route-87kms.jpg "Route 87kms")
 

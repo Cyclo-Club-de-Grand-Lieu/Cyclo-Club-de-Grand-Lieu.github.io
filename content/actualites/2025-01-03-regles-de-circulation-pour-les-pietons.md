@@ -7,4 +7,4 @@ categories: ["Sécurité"]
 ---
 
 
-[LES REGLES DE CIRCULATION POUR LES PIÉTONS](https://www.securite-routiere.gouv.fr/reglementation-liee-aux-modes-de-deplacements/pietons-et-mobilite-urbaine/reglementation-des)
+[Les règles de circulation pour les piétons](https://www.securite-routiere.gouv.fr/reglementation-liee-aux-modes-de-deplacements/pietons-et-mobilite-urbaine/reglementation-des)

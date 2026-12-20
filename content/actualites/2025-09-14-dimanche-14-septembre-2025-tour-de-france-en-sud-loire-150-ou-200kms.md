@@ -10,7 +10,7 @@ Amis at Amies cyclistes 🚴‍♀🚴🚴‍♂,
 
  Le Tour de France en Sud Loire a lieu le
 
-DIMANCHE 14 SEPTEMBRE 2025, départ de St Aignan de Grand Lieu (44)
+Dimanche 14 septembre 2025, départ de St-Aignan-de-Grand-Lieu (44)
 
 150km (D+ 830m) ou 200km (D+1120m) Corse inclue
 
@@ -30,7 +30,7 @@ Départ 7h50-> Groupe 150kms moy 22-25kms/h
 
 Tarif : 10€
 
-INSCRIPTION SUR YAPLA JUSQU'AU 5 SEPTEMBRE. (TERMINÉ)
+### Inscription sur Yapla jusqu'au 5 septembre (terminé)
 
 [![Tdf f 2025](/medias/images/tdf-f-2025.jpg)](/medias/images/tdf-f-2025.jpg "Tdf f 2025")
 
@@ -38,4 +38,4 @@ INSCRIPTION SUR YAPLA JUSQU'AU 5 SEPTEMBRE. (TERMINÉ)
 
 **l'évènement est terminé**
 
-[LES PHOTOS ET LES COMMENTAIRES](/pages/nos-organisations/tour-de-france-en-sud-loire-le-samedi-22-avril-2023/)
+[Les photos et les commentaires](/pages/nos-organisations/tour-de-france-en-sud-loire-le-samedi-22-avril-2023/)

@@ -7,7 +7,7 @@ weight: 36
 categories: ["Sorties hebdomadaires"]
 ---
 
-[CCGL 90 BARBECHAT](https://www.openrunner.com/route-details/19286883)
+[CCGL 90 – Barbechat](https://www.openrunner.com/route-details/19286883)
 
 [CCGL 75Kms-NE](https://www.openrunner.com/route-details/19257248)
 
