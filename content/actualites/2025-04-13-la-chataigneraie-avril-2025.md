@@ -5,7 +5,7 @@ featureimage: "actualites/2025-04-13-la-chataigneraie-avril-2025.jpg"
 date: "2025-04-13"
 lastmod: "2025-12-16T16:13:26+01:00"
 weight: 30
-categories: ["Week-end cyclo"]
+categories: ["Week-end"]
 aliases: ["/pages/nos-circuits/nos-sorties-communes/la-chataigneraie-avril-2025.html", "/pages/nos-circuits/nos-sorties-communes/la-chataigneraie-avril-2025/"]
 ---
 

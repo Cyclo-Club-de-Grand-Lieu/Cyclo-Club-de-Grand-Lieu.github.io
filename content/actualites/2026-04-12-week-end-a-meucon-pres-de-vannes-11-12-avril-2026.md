@@ -20,7 +20,7 @@ Le dimanche
 
 Chacun a pu suivre les circuits de la rando du club de Meucon Vélo.
 
-[Plus de photos ici](/categories/week-end-cyclo/)
+[Plus de photos ici](/categories/week-end/)
 
 Les cyclos à l'arrivée de la liaison SAGL6meucon au camping le Samedi en début d'après-midi .
 

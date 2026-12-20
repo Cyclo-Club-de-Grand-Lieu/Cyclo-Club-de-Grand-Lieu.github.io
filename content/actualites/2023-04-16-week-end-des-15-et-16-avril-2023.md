@@ -5,7 +5,7 @@ featureimage: "actualites/2023-04-16-week-end-des-15-et-16-avril-2023.jpg"
 date: "2023-04-16"
 lastmod: "2024-05-27T13:04:22+02:00"
 weight: 35
-categories: ["Week-end cyclo"]
+categories: ["Week-end"]
 aliases: ["/pages/nos-circuits/nos-sorties-communes/week-end-des-15-et-16-avril-2023.html", "/pages/nos-circuits/nos-sorties-communes/week-end-des-15-et-16-avril-2023/"]
 ---
 
