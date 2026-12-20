@@ -4,6 +4,7 @@ slug: "cyclo-route-horaire-d-hiver-depart-8h45-a-partir-du-dimanche-22-novembre-
 date: "2026-11-22"
 featureimage: "medias/images/reveil.svg"
 weight: 1
+categories: ["Sorties hebdomadaires"]
 ---
 
 Attention ! Les départs se feront à 8H45 , RDV  mini 5 minutes avant .

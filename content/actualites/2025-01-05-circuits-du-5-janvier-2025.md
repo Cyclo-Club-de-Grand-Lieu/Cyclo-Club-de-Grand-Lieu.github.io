@@ -4,7 +4,7 @@ slug: "circuits-du-5-janvier-2025"
 featureimage: "actualites/2025-01-05-circuits-du-5-janvier-2025.jpg"
 date: "2025-01-05"
 weight: 36
-categories: ["Nos circuits"]
+categories: ["Sorties hebdomadaires"]
 ---
 
 [79.25 Km S/SEVers ST ANDRE -MORMAISON](https://www.openrunner.com/route-details/20475414)

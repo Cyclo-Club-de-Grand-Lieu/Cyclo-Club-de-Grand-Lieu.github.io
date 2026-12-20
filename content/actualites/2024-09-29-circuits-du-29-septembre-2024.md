@@ -4,7 +4,7 @@ slug: "circuits-du-29-septembre-2024"
 featureimage: "actualites/2024-09-29-circuits-du-29-septembre-2024.jpg"
 date: "2024-09-29"
 weight: 36
-categories: ["Nos circuits"]
+categories: ["Sorties hebdomadaires"]
 ---
 
 [CCGL LA BERNARDIERE 89KMS](https://www.openrunner.com/route-details/18628010)

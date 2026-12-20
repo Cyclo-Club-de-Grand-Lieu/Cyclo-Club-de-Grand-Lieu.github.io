@@ -4,6 +4,7 @@ slug: "dimanche-29-mars-tour-de-nantes"
 featureimage: "actualites/2026-03-29-dimanche-29-mars-tour-de-nantes.jpg"
 date: "2026-03-29"
 weight: 8
+categories: ["Sorties hebdomadaires"]
 ---
 
 le groupe 1 en préparation de la liaison St Aignan - Meucon à réalisé le tour de l"agglomération Nantaise avec le retour par le bac de Loire entre Coueron et le Pellerin.

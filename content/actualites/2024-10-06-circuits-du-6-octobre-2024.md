@@ -4,7 +4,7 @@ slug: "circuits-du-6-octobre-2024"
 featureimage: "actualites/2024-10-06-circuits-du-6-octobre-2024.jpg"
 date: "2024-10-06"
 weight: 36
-categories: ["Nos circuits"]
+categories: ["Sorties hebdomadaires"]
 ---
 
 [90.6 Km S CCGL](https://www.openrunner.com/route-details/20023051)

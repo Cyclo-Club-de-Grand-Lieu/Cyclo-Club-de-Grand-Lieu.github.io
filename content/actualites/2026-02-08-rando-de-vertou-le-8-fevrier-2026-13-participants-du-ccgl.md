@@ -4,6 +4,7 @@ slug: "rando-de-vertou-le-8-fevrier-2026-13-participants-du-ccgl"
 featureimage: "actualites/2026-02-08-rando-de-vertou-le-8-fevrier-2026-13-participants-du-ccgl.jpg"
 date: "2026-02-08"
 weight: 11
+categories: ["Sorties hebdomadaires", "Randos extérieures"]
 ---
 
 Le CCGL se déplace à VERTOU - Inscription financée  par le club - signature sur la liste CCGL au départ de la rando - Tenue du club exigée sauf nouveaux adhérents.

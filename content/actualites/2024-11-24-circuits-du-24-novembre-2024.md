@@ -4,7 +4,7 @@ slug: "circuits-du-24-novembre-2024"
 featureimage: "actualites/2024-11-24-circuits-du-24-novembre-2024.jpg"
 date: "2024-11-24"
 weight: 36
-categories: ["Nos circuits"]
+categories: ["Sorties hebdomadaires"]
 ---
 
 [83.77 Km S](https://www.openrunner.com/route-details/20293251)

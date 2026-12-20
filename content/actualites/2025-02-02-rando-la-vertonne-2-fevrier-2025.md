@@ -4,7 +4,7 @@ slug: "rando-la-vertonne-2-fevrier-2025"
 featureimage: "actualites/2025-02-02-rando-la-vertonne-2-fevrier-2025.jpg"
 date: "2025-02-02"
 weight: 36
-categories: ["Nos circuits"]
+categories: ["Sorties hebdomadaires"]
 ---
 
 [![Flyer vertonne 2025](/medias/images/flyer-vertonne-2025.jpg)](/medias/images/flyer-vertonne-2025.jpg "Flyer vertonne 2025")

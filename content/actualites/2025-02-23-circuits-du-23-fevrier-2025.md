@@ -4,7 +4,7 @@ slug: "circuits-du-23-fevrier-2025"
 featureimage: "actualites/2025-02-23-circuits-du-23-fevrier-2025.jpg"
 date: "2025-02-23"
 weight: 36
-categories: ["Nos circuits"]
+categories: ["Sorties hebdomadaires"]
 ---
 
 [81,66 Km 382 mD+ W/S](https://www.openrunner.com/route-details/20752158)

@@ -4,6 +4,7 @@ slug: "rando-des-sorinieres-10-mai-rando-de-geneston-24-mai-rando-de-psp-le-31-m
 featureimage: "actualites/2026-05-10-rando-des-sorinieres-10-mai-rando-de-geneston-24-mai-rando-de-psp-le-31-mai-tdf.jpg"
 date: "2026-05-10"
 weight: 4
+categories: ["Sorties hebdomadaires", "Randos extérieures"]
 ---
 
 [![2026 les sorinieres](/medias/images/2026-les-sorinieres.jpg)](/medias/images/2026-les-sorinieres.jpg "2026 les sorinieres")

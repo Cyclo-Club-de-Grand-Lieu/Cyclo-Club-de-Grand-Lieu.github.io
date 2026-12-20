@@ -4,7 +4,7 @@ slug: "circuits-du-17-novembre-2024"
 featureimage: "actualites/2024-11-17-circuits-du-17-novembre-2024.jpg"
 date: "2024-11-17"
 weight: 36
-categories: ["Nos circuits"]
+categories: ["Sorties hebdomadaires"]
 ---
 
 [83.4 Km W-SW](https://www.openrunner.com/route-details/20259310)

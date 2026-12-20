@@ -4,7 +4,7 @@ slug: "circuits-du-22-decembre-2024"
 featureimage: "actualites/2024-12-22-circuits-du-22-decembre-2024.jpg"
 date: "2024-12-22"
 weight: 36
-categories: ["Nos circuits"]
+categories: ["Sorties hebdomadaires"]
 ---
 
 [76.9 Km W vers ARTHON](https://www.openrunner.com/route-details/20417118)

@@ -4,6 +4,7 @@ slug: "stage-a-vic-s-cere-dans-le-cantal-du-7-au-11-mai-2026"
 featureimage: "actualites/2026-05-11-stage-a-vic-s-cere-dans-le-cantal-du-7-au-11-mai-2026.jpg"
 date: "2026-05-11"
 weight: 5
+categories: ["Sorties exceptionnelles"]
 ---
 
 L'info est donnée sur le tableau d'affichage de l'EVL

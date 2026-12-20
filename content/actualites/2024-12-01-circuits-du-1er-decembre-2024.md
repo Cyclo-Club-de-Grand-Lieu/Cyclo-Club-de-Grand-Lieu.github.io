@@ -4,7 +4,7 @@ slug: "circuits-du-1er-decembre-2024"
 featureimage: "actualites/2024-12-01-circuits-du-1er-decembre-2024.jpg"
 date: "2024-12-01"
 weight: 36
-categories: ["Nos circuits"]
+categories: ["Sorties hebdomadaires"]
 ---
 
 [CCGL221211-SSE-75kms](https://www.openrunner.com/route-details/15932663)

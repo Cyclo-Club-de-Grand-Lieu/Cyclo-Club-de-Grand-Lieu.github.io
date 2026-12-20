@@ -4,6 +4,7 @@ slug: "dimanche-13-septembre-2026-rando-la-grandlieu-cyclo-gravel"
 featureimage: "actualites/2026-09-13-dimanche-13-septembre-2026-rando-la-grandlieu-cyclo-gravel.jpg"
 date: "2026-09-13"
 weight: 2
+categories: ["Nos organisations"]
 ---
 
 Amis at Amies cyclistes 🚴‍♀🚴🚴‍♂,

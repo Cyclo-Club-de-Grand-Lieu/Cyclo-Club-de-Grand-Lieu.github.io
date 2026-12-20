@@ -4,7 +4,7 @@ slug: "circuits-du-19-janvier-2025"
 featureimage: "actualites/2025-01-19-circuits-du-19-janvier-2025.jpg"
 date: "2025-01-19"
 weight: 36
-categories: ["Nos circuits"]
+categories: ["Sorties hebdomadaires"]
 ---
 
 [78,1 Km S SE](https://www.openrunner.com/route-details/20545732)

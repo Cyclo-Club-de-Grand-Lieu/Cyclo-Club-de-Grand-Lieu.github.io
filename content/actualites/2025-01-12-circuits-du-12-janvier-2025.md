@@ -4,7 +4,7 @@ slug: "circuits-du-12-janvier-2025"
 featureimage: "actualites/2025-01-12-circuits-du-12-janvier-2025.jpg"
 date: "2025-01-12"
 weight: 36
-categories: ["Nos circuits"]
+categories: ["Sorties hebdomadaires"]
 ---
 
 [CCGL 79Kms NNE](https://www.openrunner.com/route-details/20510256)

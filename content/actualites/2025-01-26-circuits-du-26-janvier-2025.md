@@ -4,7 +4,7 @@ slug: "circuits-du-26-janvier-2025"
 featureimage: "actualites/2025-01-26-circuits-du-26-janvier-2025.jpg"
 date: "2025-01-26"
 weight: 36
-categories: ["Nos circuits"]
+categories: ["Sorties hebdomadaires"]
 ---
 
 [76.9 Km S SE](https://www.openrunner.com/route-details/20584159)

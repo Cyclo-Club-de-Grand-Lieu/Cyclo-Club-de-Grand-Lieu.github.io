@@ -4,7 +4,7 @@ slug: "circuits-du-28-aout-et-1er-septembre-2024"
 featureimage: "actualites/2024-09-01-circuits-du-28-aout-et-1er-septembre-2024.jpg"
 date: "2024-09-01"
 weight: 36
-categories: ["Nos circuits"]
+categories: ["Sorties hebdomadaires"]
 ---
 
 [CCGL 2024-90KMS](https://www.openrunner.com/route-details/18841905)

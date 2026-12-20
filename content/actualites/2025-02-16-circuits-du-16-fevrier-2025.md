@@ -4,7 +4,7 @@ slug: "circuits-du-16-fevrier-2025"
 featureimage: "actualites/2025-02-16-circuits-du-16-fevrier-2025.jpg"
 date: "2025-02-16"
 weight: 36
-categories: ["Nos circuits"]
+categories: ["Sorties hebdomadaires"]
 ---
 
 [76.3 Km vers l'EST](https://www.openrunner.com/route-details/20702826)

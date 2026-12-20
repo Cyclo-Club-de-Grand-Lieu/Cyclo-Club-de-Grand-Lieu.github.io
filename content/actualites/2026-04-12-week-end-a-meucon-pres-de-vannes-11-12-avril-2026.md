@@ -4,6 +4,7 @@ slug: "week-end-a-meucon-pres-de-vannes-11-12-avril-2026"
 featureimage: "actualites/2026-04-12-week-end-a-meucon-pres-de-vannes-11-12-avril-2026.jpg"
 date: "2026-04-12"
 weight: 6
+categories: ["Week-end"]
 ---
 
 Superbe week-end vélo près de Vannes les 11 et 12 Avril 2026

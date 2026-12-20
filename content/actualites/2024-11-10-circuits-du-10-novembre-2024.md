@@ -4,7 +4,7 @@ slug: "circuits-du-10-novembre-2024"
 featureimage: "actualites/2024-11-10-circuits-du-10-novembre-2024.jpg"
 date: "2024-11-10"
 weight: 36
-categories: ["Nos circuits"]
+categories: ["Sorties hebdomadaires"]
 ---
 
 [88.6 Km E-NE](https://www.openrunner.com/route-details/20205508)

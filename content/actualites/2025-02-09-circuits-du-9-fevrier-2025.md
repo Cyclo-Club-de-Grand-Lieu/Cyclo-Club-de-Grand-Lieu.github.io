@@ -4,7 +4,7 @@ slug: "circuits-du-9-fevrier-2025"
 featureimage: "actualites/2025-02-09-circuits-du-9-fevrier-2025.jpg"
 date: "2025-02-09"
 weight: 36
-categories: ["Nos circuits"]
+categories: ["Sorties hebdomadaires"]
 ---
 
 [78 Km S SE](https://www.openrunner.com/route-details/20662698)

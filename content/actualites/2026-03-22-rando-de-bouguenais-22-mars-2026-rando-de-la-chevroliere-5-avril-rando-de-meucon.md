@@ -4,6 +4,7 @@ slug: "rando-de-bouguenais-22-mars-2026-rando-de-la-chevroliere-5-avril-rando-de
 featureimage: "actualites/2026-03-22-rando-de-bouguenais-22-mars-2026-rando-de-la-chevroliere-5-avril-rando-de-meucon.jpg"
 date: "2026-03-22"
 weight: 9
+categories: ["Sorties hebdomadaires", "Randos extérieures"]
 ---
 
 [![Tract 89818](/medias/images/tract-89818.jpg)](/medias/images/tract-89818.jpg "Tract 89818")

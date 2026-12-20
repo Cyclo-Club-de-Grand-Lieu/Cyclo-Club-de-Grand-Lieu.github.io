@@ -4,7 +4,7 @@ slug: "circuits-du-13-octobre-2024"
 featureimage: "actualites/2024-10-13-circuits-du-13-octobre-2024.jpg"
 date: "2024-10-13"
 weight: 36
-categories: ["Nos circuits"]
+categories: ["Sorties hebdomadaires"]
 ---
 
 [91.7 lm S /SE-CCGL](https://www.openrunner.com/route-details/20058386)

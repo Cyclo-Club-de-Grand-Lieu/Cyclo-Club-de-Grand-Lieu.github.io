@@ -4,7 +4,7 @@ slug: "nos-circuits"
 featureimage: "actualites/2025-03-30-nos-circuits.jpg"
 date: "2025-03-30"
 weight: 36
-categories: ["Nos circuits"]
+categories: ["Sorties hebdomadaires"]
 aliases: ["/pages/nos-circuits/nos-circuits.html", "/pages/nos-circuits/nos-circuits/"]
 ---
 

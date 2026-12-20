@@ -4,7 +4,7 @@ slug: "circuits-du-7-juillet-2024"
 featureimage: "actualites/2024-07-07-circuits-du-7-juillet-2024.jpg"
 date: "2024-07-07"
 weight: 36
-categories: ["Nos circuits"]
+categories: ["Sorties hebdomadaires"]
 ---
 
 [CCGL BOIS DE CÉNÉ 86KMS](https://www.openrunner.com/route-details/19360842)
